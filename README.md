@@ -1,0 +1,1 @@
+This project is a multi-threaded network port scanner built using Python and Tkinter. It allows users to scan a range of ports on a target system and identify open ports along with their associated services.
